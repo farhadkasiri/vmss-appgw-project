@@ -1,0 +1,21 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Local environment / editor
+*.log
+*.bak
+*.swp
+.DS_Store
+
+# SSH keys (just in case)
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Sensitive files
+*.pem
+*.key
